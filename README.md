@@ -1,13 +1,6 @@
 # 💫 About Me
 Final-year Cybersecurity engineer with a production mindset. Hands-on experience in **SOC operations, vulnerability assessment, and offensive security**. Practical with Nmap, Metasploit, Burp Suite and SIEMs (Splunk, Wazuh) for log analysis, event correlation and incident response. Applied AI/ML for anomaly detection and automated threat identification (Doc2Vec, RandomForest, MLP). Focused on building secure, scalable backend systems that are production-ready.
 
----
-
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohith-reddy-yarrasani-00b68a26b/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohithreddy.yarrasani@gmail.com)
-
----
 
 ## 🧠 Coding & Security Platforms
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-B3g1nn3r-0ABF53?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/B3g1nn3r)
