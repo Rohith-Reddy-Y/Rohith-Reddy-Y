@@ -4,7 +4,7 @@ Final-year Cybersecurity engineer with a production mindset. Hands-on experience
 
 ## 🧠 Coding & Security Platforms
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-B3g1nn3r-0ABF53?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/B3g1nn3r)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Rohith__Reddy__Yarrasani-FE7A16?logo=leetcode&logoColor=white)](https://leetcode.com/Rohith_Reddy_Yarrasani/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Rohith__Reddy__Yarrasani-FE7A16?logo=leetcode&logoColor=white)](https://leetcode.com/Rohith/)
 
 ---
 
