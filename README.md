@@ -34,11 +34,11 @@ Final-year Cybersecurity engineer with a production mindset. Hands-on experience
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Rohith-Reddy-Y&theme=darcula&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=Rohith-Reddy-Y&theme=darcula)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith-Reddy-Y&theme=darcula&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=Rohith&theme=darcula&include_all_commits=true&count_private=true)
+![](https://nirzak-streak-stats.vercel.app/?user=Rohith&theme=darcula)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith&theme=darcula&layout=compact)
 
 ---
 
 
-[![](https://visitcount.itsvg.in/api?id=Rohith-Reddy-Y&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=Rohith&icon=0&color=0)](https://visitcount.itsvg.in)
